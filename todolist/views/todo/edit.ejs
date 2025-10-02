@@ -1,0 +1,14 @@
+<%- include('../_header',{title:'แก้ไข'}) %>
+<form id="edit-form">
+<div class="mb-3">
+<label class="form-label">Title</label>
+<input type="text" name="title" class="form-control" value="<%= todo.title %>" required>
+</div>
+<div class="form-check mb-3">
+<input type="checkbox" class="form-check-input" name="completed" <%= todo.completed?"checked":"" %>>
+<label class="form-check-label">Completed</label>
+</div>
+<button type="submit" class="btn btn-success">Update</button>
+<a href="/todos" class="btn btn-secondary">Back</a>
+</form>
+<%- include('../_footer') %>
